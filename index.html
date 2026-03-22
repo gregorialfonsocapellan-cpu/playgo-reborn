@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayGo Reborn</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+
+<body>
+
+
+
+<div id="pantalla-error">
+    <h1>⚠ ERROR 404</h1>
+<h2>PlayGo ha sido eliminado de la existencia digital.</h2>
+<h2>Registros borrados. Servidores desconectados.</h2>
+<h2>Origen del ataque: desconocido.</h2>
+
+<h2>Para celebrar nuestro regreso, te damos 1 mes de </h2>
+<h2>suscripción totalmente GRATIS con acceso a contenido ilimitado 🎬📺</h2>
+
+<h2>🔥 Películas, series y anime sin restricciones.</h2>
+<h2>🔥 Sin interrupciones. Sin límites.</h2>
+
+<form onsubmit="login(event)">
+    <h2>Iniciar Sesión</h2>
+
+    <input type="text" id="usuario" placeholder="Usuario" required><br><br>
+
+    <input type="password" id="password" placeholder="Contraseña" required><br><br>
+
+    <button type="submit">ENTRAR</button>
+</form>
+
+<h2 id="mensaje">Enviaremos un mensaje a tu correo electronico</h2>
+
+<button id="boton-entrar" onclick="recuperar()">ENTRAR</button>
+
+<p style="
+    font-size: 24px;
+    color: #ff0000;
+    background: black;
+    padding: 15px 25PX;
+    border: 2px solid #ffffff;
+    display: inline-block;
+    box-shadow: 0 0 15px #d2e2df;
+">
+[Haz clic para Explorar el nuevo PlayGo ¨FenixGo¨]
+</p>
+</div>
+
+<div id="contenido" class="oculto">
+
+<header class="barra">
+
+    <div class="logo">
+        🎬 FenixGo
+    </div>
+
+   <nav class="menu">
+        <a href="peliculas.html">Películas</a>
+        <a href="series.html">Series</a>
+        <a href="anime.html">Animes</a>
+        <a href="historia.html">Historia</a>
+
+    </nav>
+
+</header>
+
+<main>
+    <section>
+    <h2>🎬 Contenido Destacado</h2>
+
+    <div class="carrusel">
+        <button class="prev" onclick="mover(-1)">❮</button>
+
+        <div class="carrusel-contenedor">
+            <img src="img/peli1.jfif" class="slide">
+            <img src="img/peli2.jfif" class="slide">
+            <img src="img/peli3.jfif" class="slide">
+            <img src="img/peli4.jfif" class="slide">
+            <img src="img/peli5.jpg" class="slide">
+            <img src="img/peli6.jpg" class="slide">
+            <img src="img/peli7.jpg" class="slide">
+            <img src="img/peli8.jpg" class="slide">
+            <img src="img/peli10.png" class="slide">
+            <img src="img/peli20.jpg" class="slide">
+            <img src="img/peli11.jpeg" class="slide">
+            <img src="img/peli12.jpg" class="slide">
+            <img src="img/peli13.jpg" class="slide">
+            <img src="img/peli15.webp" class="slide">
+            <img src="img/peli2.jfif" class="slide">
+            <img src="img/peli16.jpeg" class="slide">
+            <img src="img/peli17.jpg" class="slide">
+            <img src="img/peli18.jpg" class="slide">
+            <img src="img/peli19.jpg" class="slide">
+            <img src="img/peli20.jpg" class="slide">
+          
+        </div>
+
+        <button class="next" onclick="mover(1)">❯</button>
+    </div>
+</section>
+</main>
+
+
+</div>
+
+
+ <div id="chatbot">
+
+    <div id="chat-header" onclick="toggleChat()">💬 Asistente</div>
+
+    <div id="chat-body" class="oculto">
+        <div id="chat-mensajes"></div>
+
+        <input type="text" id="chat-input" placeholder="Escribe aquí...">
+        <button onclick="enviarMensaje()">Enviar</button>
+    </div>
+
+</div>
+
+
+<script src="js/script.js"></script>
+
+<footer>
+    <p>© 2026 FenixGo</p>
+    <div class="redes">
+        <a href="https://www.facebook.com/share/17FVSRbU1K/" target="_blank">
+            <i class="fab fa-facebook-f">acebook</i>
+        </a>
+        <a href="https://www.instagram.com/fenixgo26?igsh=NTM1bjN4bmU5MmNp" target="_blank">
+            <i class="fab fa-instagram">Insgatram</i>
+        </a>
+    </div>
+</footer>
+
+
+</body>
